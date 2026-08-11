@@ -1,0 +1,8 @@
+# Vercel ignores these files/directories (Vercel runs its own build)
+.next
+node_modules
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+README.md
